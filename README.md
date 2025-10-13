@@ -1,2 +1,1 @@
-# OOP-stepic
-Курс по ООП (Python)
+Скрипт (Python) Excel
